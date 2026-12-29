@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: Raid Replay UI
+## Notes: Керування реплеями рейдів (mod-raid-replay). Відкрити: /replay
+## Version: 3.9
+## SavedVariablesPerCharacter: RaidReplayUIDB
+RaidReplayUI.lua

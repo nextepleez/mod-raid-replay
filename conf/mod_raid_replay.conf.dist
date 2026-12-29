@@ -1,0 +1,95 @@
+[worldserver]
+
+########################################
+# mod-raid-replay
+########################################
+#
+#    RaidReplay.Enable
+#        Description: Turns the whole module on or off.
+#        Default:     1
+
+RaidReplay.Enable = 1
+
+#
+#    RaidReplay.RecordBosses
+#        Description: Record every raid boss fight automatically.
+#                     Manual recording with ".replay record" works either way.
+#        Default:     1
+
+RaidReplay.RecordBosses = 1
+
+#
+#    RaidReplay.Directory
+#        Description: Folder for recordings, relative to the folder worldserver is started from.
+#                     Old ones are deleted, see RaidReplay.KeepDays.
+#        Default:     "replays"
+
+RaidReplay.Directory = "replays"
+
+#
+#    RaidReplay.Radius
+#        Description: How far from any raid member things are recorded, in yards (20 - 300).
+#        Default:     120
+
+RaidReplay.Radius = 120
+
+#
+#    RaidReplay.MinDuration
+#        Description: Boss fights shorter than this are not saved, in seconds.
+#        Default:     10
+
+RaidReplay.MinDuration = 10
+
+#
+#    RaidReplay.TailDuration
+#        Description: How long to keep recording after a kill or a wipe, in seconds.
+#        Default:     5
+
+RaidReplay.TailDuration = 5
+
+#
+#    RaidReplay.MaxSizeMB
+#        Description: Stop a recording that grows beyond this size.
+#        Default:     128
+
+RaidReplay.MaxSizeMB = 128
+
+#
+#    RaidReplay.ManualLimit
+#        Description: A recording started by hand stops after this many minutes (1 - 120).
+#        Default:     15
+
+RaidReplay.ManualLimit = 15
+
+#
+#    RaidReplay.KeepDays
+#        Description: Wipes and recordings made by hand are deleted after this many days.
+#                     Kills stay. 0 keeps everything.
+#        Default:     14
+
+RaidReplay.KeepDays = 14
+
+#
+#    RaidReplay.FolderLimitMB
+#        Description: How much space all recordings may take together. When there is no more room, the oldest
+#                     wipes and recordings made by hand are deleted first, then the oldest kills.
+#                     0 means no limit.
+#        Default:     5120
+
+RaidReplay.FolderLimitMB = 5120
+
+#
+#    RaidReplay.ManualPerPlayer
+#        Description: How many recordings made by hand each account keeps. A new one replaces the oldest.
+#                     0 means no limit.
+#        Default:     10
+
+RaidReplay.ManualPerPlayer = 10
+
+#
+#    RaidReplay.MaxCopies
+#        Description: How many replays can be open at the same time. Those who watch together count as one.
+#                     Each replay takes one empty copy of its raid. 0 means no limit.
+#        Default:     20
+
+RaidReplay.MaxCopies = 20
